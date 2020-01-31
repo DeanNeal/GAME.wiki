@@ -1,3 +1,3 @@
-### # https://freefrontend.com/css-loaders/
+### https://freefrontend.com/css-loaders/
 
-### # http://www.threejsgames.com/extensions/#threex.text
+### http://www.threejsgames.com/extensions/#threex.text
